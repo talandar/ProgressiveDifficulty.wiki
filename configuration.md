@@ -1,0 +1,2 @@
+# Defaults
+When possible the defaults for controllers are based on what mods are installed.  For example, the Achievement controller will, if it finds no configuration, will attempt to discover all achievements that are registered, and set their value to 0.  In this way, you don't have to go and find registry names for achievements or mobs to set their difficulty.
