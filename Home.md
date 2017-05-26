@@ -6,3 +6,6 @@ Progressive Difficulty's code is MIT licensed.  No additional permission is requ
 
 ### Pack Makers and Players
 Progressive Difficulty is very configurable, so please see the configuration section.  The default configurations are reasonable, but do not explore the depth of functionality that is possible.
+
+### Server Owners
+Progressive Difficulty is a Server-Side only mod.  You can add progressive difficulty to any forge server without requiring the users to add it to their instance.
