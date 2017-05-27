@@ -16,7 +16,9 @@ Adds difficulty for mob kills, regardless of which type of mob was killed or to 
 The configuration "PerHundredKillsAddedDifficulty" does not have to be an integer, and should probably be relatively low, or players may find themselves attacked by high difficulty mobs too early.
 
 ## Blocks Broken Controller
+Adds difficulty for each block broken.  This would have the effect of gradually raising the difficulty over time, while the player mines or harvests.  This value should probably be small, to avoid a heavy branch-miner (or instant-mine miner) from being overwhelmed by very difficulty mobs.  Uses the [MultiplePlayerCombinationType](MultiplePlayerCombinationType ) options for players close by.
 ## Depth Controller
+Adds difficulty depending on the depth of the spawn.  Spawns at or above Y=64 are not affected.  Each block of depth below Y=64 adds the configured difficulty.  This means mobs spawning in low caves or branch mines at diamond level are more difficult.
 ## Distance from Spawn Controller
 ## Player Time In World Controller
 ## Specific Mob Kills Controller
