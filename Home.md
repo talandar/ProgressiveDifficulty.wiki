@@ -1,7 +1,7 @@
 # About
 Progressive Difficulty is a minecraft mod for version 1.11.2.  The mod's goal is to provide a less flat difficulty curve, while being as configurable as possible for the user or modpack maker.  The way this is achieved is though applying [difficulty modifiers](modifiers) to mobs that spawn based on [difficulty controllers](controllers).  The controllers and modifiers are very [configurable](configuration), so many different experiences are possible.
 
-# Permissions
+### Permissions
 Progressive Difficulty's code is MIT licensed.  No additional permission is required to add it to a modpack for distribution.
 
 ### Pack Makers and Players
