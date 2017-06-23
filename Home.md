@@ -9,3 +9,6 @@ Progressive Difficulty is very configurable, so please see the configuration sec
 
 ### Server Owners
 Progressive Difficulty is a Server-Side only mod.  You can add progressive difficulty to any forge server without requiring the users to add it to their instance.
+
+### Coming Soon and New Features
+Check out the [roadmap](roadmap) for features that might be coming soon.  If you have ideas for modifiers, controllers, or anything else, make an issue here, or a comment on CurseForge, and I'll check it out!
