@@ -2,6 +2,10 @@
 Modifiers are used during the [spawning](spawning) of mobs to add difficulty to those mobs.  Each modifier is configurable and disable-able.
 ## Add Health Modifier
 Adds a point of health (half a heart) to a mob per time it is chosen.  Valid for all mobs.
+## Regeneration Modifier (v1.1 and later)
+Regenerate health over time, as the potion effect.  Valid for non-undead mobs (creepers, endermen, etc)
+## Fire Aspect Modifier (v1.1 and later)
+Set the player on fire for three seconds on hit.  Valid for all mobs.
 ## Creeper Precharge Modifier
 Causes a creeper with this modifier to spawn charged, as if it had been hit by lightning.  Not valid for non-creepers.
 ## Potion Modifiers
