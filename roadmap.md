@@ -9,5 +9,6 @@ ___
 * fiery modifier, add fire aspect to attacks
 * vampiric modifier, steal damage done as health
 * potion effect on-hit modifiers (slow, poison, mining fatigue, hunger, etc)
-* regeneration modifier
+* ~~regeneration modifier~~ completed for version 1.1
+* a way of displaying general difficulty of mob and/or which modifiers have been applied
 
