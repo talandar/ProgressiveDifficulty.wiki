@@ -2,7 +2,7 @@
 
 This is a list of features that I would like to add.  Inclusion on this list does not mean it will happen, only that I like the idea, and that it's a good fit for the mod.  These are in no particular order.
 ___
-* ~~Piercing Modifier, ignoring some/all of the user's armor.  This has a problem with super-high level armor (draconic, quantum, etc) that means its an arms race that I'm not sure I'm interested in.  Still, I can work to negate at least some armor to increase damage done.~~ completed pending #1
+* ~~Piercing Modifier, ignoring some/all of the user's armor.  This has a problem with super-high level armor (draconic, quantum, etc) that means its an arms race that I'm not sure I'm interested in.  Still, I can work to negate at least some armor to increase damage done.~~ completed pending issue#1
 * Gaze attacks, debuffing the player that is being targeted with various effects (hunger, slow, weak, mining fatigue, etc)
 * Area-based difficulty config, where the configuration can be set up to use an entirely different configuration file for different regions.  This would allow map makers to create safe spaces and very dangerous spaces within the same map.
 * light-ignoring mob spawns
