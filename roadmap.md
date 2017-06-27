@@ -9,8 +9,11 @@ ___
 * ~~Piercing Modifier, ignoring some/all of the user's armor.  This has a problem with super-high level armor (draconic, quantum, etc) that means its an arms race that I'm not sure I'm interested in.  Still, I can work to negate at least some armor to increase damage done.~~ completed pending issue#1
 * Gaze attacks, debuffing the player that is being targeted with various effects (hunger, slow, weak, mining fatigue, etc)
 * Area-based difficulty config, where the configuration can be set up to use an entirely different configuration file for different regions.  This would allow map makers to create safe spaces and very dangerous spaces within the same map.
+* Mob-based difficulty config, allowing more zombie health to be cheaper than more creeper health, for example
+* combine both of those ^^ in a reasonable way, somehow...
 * light-ignoring mob spawns
 * vampiric modifier, steal damage done as health
 * potion effect on-hit modifiers (slow, poison, mining fatigue, hunger, etc)
 * a way of displaying general difficulty of mob and/or which modifiers have been applied
+* integration with whatever HQM-style mods appear, allowing HQM pack makers to adjust difficulty when quests are completed.
 
