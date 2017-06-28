@@ -4,6 +4,7 @@ This is a list of features that I would like to add.  Inclusion on this list doe
 ## Coming soon (v1.1)
 * regeneration modifier
 * fiery modifier, add fire aspect to attacks
+* vampiric modifier, steal damage done as health
 ___
 ## Roadmap
 * ~~Piercing Modifier, ignoring some/all of the user's armor.  This has a problem with super-high level armor (draconic, quantum, etc) that means its an arms race that I'm not sure I'm interested in.  Still, I can work to negate at least some armor to increase damage done.~~ completed pending issue#1
@@ -12,8 +13,8 @@ ___
 * Mob-based difficulty config, allowing more zombie health to be cheaper than more creeper health, for example
 * combine both of those ^^ in a reasonable way, somehow...
 * light-ignoring mob spawns
-* vampiric modifier, steal damage done as health
 * potion effect on-hit modifiers (slow, poison, mining fatigue, hunger, etc)
 * a way of displaying general difficulty of mob and/or which modifiers have been applied
 * integration with whatever HQM-style mods appear, allowing HQM pack makers to adjust difficulty when quests are completed.
+* change strength modifier to use the on hit event, rather than applying the strength effect.  this will allow all mobs to use it, including ranged mobs and creepers
 
