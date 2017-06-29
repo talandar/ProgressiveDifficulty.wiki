@@ -1,11 +1,8 @@
 # Roadmap and Coming Soon
 
 This is a list of features that I would like to add.  Inclusion on this list does not mean it will happen, only that I like the idea, and that it's a good fit for the mod.  These are in no particular order.
-## Coming soon (v1.1)
-* regeneration modifier
-* fiery modifier, add fire aspect to attacks
-* vampiric modifier, steal damage done as health
-* Gaze modifiers, debuffing the player that is being targeted with various effects (hunger, slow, weak, mining fatigue)
+## Coming soon
+* ???
 ___
 ## Roadmap
 * ~~Piercing Modifier, ignoring some/all of the user's armor.  This has a problem with super-high level armor (draconic, quantum, etc) that means its an arms race that I'm not sure I'm interested in.  Still, I can work to negate at least some armor to increase damage done.~~ completed pending issue#1
