@@ -18,3 +18,4 @@ ___
 * change awareness radius
 * publish official API
 * time of day controller
+* moon phase controller
