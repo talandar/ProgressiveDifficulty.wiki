@@ -15,4 +15,6 @@ ___
 * integration with whatever HQM-style mods appear, allowing HQM pack makers to adjust difficulty when quests are completed.
 * change strength modifier to use the on hit event, rather than applying the strength effect.  this will allow all mobs to use it, including ranged mobs and creepers
 * reinforcements modifier for more mobs
+* change awareness radius
+* publish official API
 
