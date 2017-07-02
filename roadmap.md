@@ -19,3 +19,4 @@ ___
 * publish official API
 * time of day controller
 * moon phase controller
+* configurable maximum for endlessly scaling controllers
