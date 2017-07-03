@@ -1,8 +1,8 @@
 # Roadmap and Coming Soon
 
 This is a list of features that I would like to add.  Inclusion on this list does not mean it will happen, only that I like the idea, and that it's a good fit for the mod.  These are in no particular order.
-## Coming soon
-* ???
+## Coming soon (v1.2)
+*  configurable, optional caps to controls that could otherwise have boundless difficulty contribution (distance from spawn, days played, etc)
 ___
 ## Roadmap
 * ~~Piercing Modifier, ignoring some/all of the user's armor.  This has a problem with super-high level armor (draconic, quantum, etc) that means its an arms race that I'm not sure I'm interested in.  Still, I can work to negate at least some armor to increase damage done.~~ completed pending issue#1
@@ -19,4 +19,3 @@ ___
 * publish official API
 * time of day controller
 * moon phase controller
-* configurable maximum for endlessly scaling controllers
