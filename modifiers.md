@@ -28,5 +28,5 @@ Slow or prevent the player's mining.
 Deplete the player's hunger bar.
 ### Weakness
 The player does less damage.
-## Piercing Modifier
+## Piercing Modifier (Minecraft 1.12 only)
 Damage done by a mob with this modifier ignores armor entirely.
