@@ -20,7 +20,10 @@ Adds difficulty depending on the distance from spawn.  This is calculated as str
 Increases difficulty over time while the player is in the world.  Adds Difficulty per the length of a minecraft day (20 minutes), but skipping the night does not increase the counter.  (The counter tracks time played, not minecraft days.)
 ## Specific Mob Kills Controller
 Similar to the All Mob Kills Controller, adds difficulty based on the number of mobs killed, but of the specific type to spawn.  Killing more creepers gradually makes creepers more difficult.
-## Achievement Controller (currently disabled, will return as Advancement Controller in version 2)
+## Achievement Controller (Minecraft 1.11 only)
 The achievement controller adds difficulty depending on which achievements players have received.  By default, all achievement values are zero, and progressive difficulty will attempt to generate a list of all the possible achievements, so that configuration is simple.  Uses the [MultiplePlayerCombinationType](MultiplePlayerCombinationType ) options for players close by.
 
 It is suggested that care is taken to only add difficulty to achievements that merit it.  Taking Inventory, for example, means very little, but killing a wither (and unlocking beacons) could merit a jump in difficulty.
+
+## From Spawner Controller (Minecraft 1.12 only)
+Adds difficulty depending on if a spawn is from a mob spawner.
