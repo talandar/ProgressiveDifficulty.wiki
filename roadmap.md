@@ -5,6 +5,7 @@ This is a list of features that I would like to add.  Inclusion on this list doe
 * configurable, optional caps to controls that could otherwise have boundless difficulty contribution (distance from spawn, days played, etc)
 * Piercing modifier, ignores player armor (unless the armor does something really sketchy)
 * From-Spawner control, adds difficulty if the mob is from a spawner
+* new console command that kills modified mobs (handy for testing, or if you get in a bind)
 
 
 ___
