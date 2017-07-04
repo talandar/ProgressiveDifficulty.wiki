@@ -2,10 +2,13 @@
 
 This is a list of features that I would like to add.  Inclusion on this list does not mean it will happen, only that I like the idea, and that it's a good fit for the mod.  These are in no particular order.
 ## Coming soon (v1.2)
-*  configurable, optional caps to controls that could otherwise have boundless difficulty contribution (distance from spawn, days played, etc)
+* configurable, optional caps to controls that could otherwise have boundless difficulty contribution (distance from spawn, days played, etc)
+* Piercing modifier, ignores player armor (unless the armor does something really sketchy)
+* From-Spawner control, adds difficulty if the mob is from a spawner
+
+
 ___
 ## Roadmap
-* ~~Piercing Modifier, ignoring some/all of the user's armor.  This has a problem with super-high level armor (draconic, quantum, etc) that means its an arms race that I'm not sure I'm interested in.  Still, I can work to negate at least some armor to increase damage done.~~ completed pending issue#1
 * Area-based difficulty config, where the configuration can be set up to use an entirely different configuration file for different regions.  This would allow map makers to create safe spaces and very dangerous spaces within the same map.
 * Mob-based difficulty config, allowing more zombie health to be cheaper than more creeper health, for example
 * combine both of those ^^ in a reasonable way, somehow...
