@@ -2,8 +2,8 @@
 
 This is a list of features that I would like to add.  Inclusion on this list does not mean it will happen, only that I like the idea, and that it's a good fit for the mod.  These are in no particular order.
 ## Coming soon (v1.3)
-* Advancement Controller for 1.12 version
-* New command (/progdiff advancements) that prints a list of advancements for use in configuring the Advancement Controller
+* (MC 1.12) Advancement Controller
+* (MC 1.12) New command (/progdiff advancements) that prints a list of advancements for use in configuring the Advancement Controller
 * ???
 ___
 ## Roadmap
