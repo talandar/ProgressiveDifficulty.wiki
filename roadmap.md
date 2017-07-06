@@ -4,6 +4,8 @@ This is a list of features that I would like to add.  Inclusion on this list doe
 ## Coming soon (v1.3)
 * (MC 1.12) Advancement Controller
 * (MC 1.12) New command (/progdiff advancements) that prints a list of advancements for use in configuring the Advancement Controller
+* (MC 1.11) Integration with 
+[Hardcore Questing Mod](https://minecraft.curseforge.com/projects/hardcore-questing-mode?gameCategorySlug=mc-mods&projectID=77027)
 * ???
 ___
 ## Roadmap
