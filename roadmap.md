@@ -5,7 +5,7 @@ This is a list of features that I would like to add.  Inclusion on this list doe
 * (MC 1.12) Advancement Controller
 * (MC 1.12) New command (/progdiff advancements) that prints a list of advancements for use in configuring the Advancement Controller
 * (MC 1.11) Integration with 
-[Hardcore Questing Mod](https://minecraft.curseforge.com/projects/hardcore-questing-mode?gameCategorySlug=mc-mods&projectID=77027)
+[Hardcore Questing Mod](https://minecraft.curseforge.com/projects/hardcore-questing-mode?gameCategorySlug=mc-mods&projectID=77027).  Uses a reputation as a difficulty counter.  This should let HQM pack makers easily configure the difficulty as the player progresses.
 * ???
 ___
 ## Roadmap
@@ -15,7 +15,6 @@ ___
 * light-ignoring mob spawns
 * potion effect on-hit modifiers (slow, poison, mining fatigue, hunger, etc)
 * a way of displaying general difficulty of mob and/or which modifiers have been applied
-* integration with whatever HQM-style mods appear, allowing HQM pack makers to adjust difficulty when quests are completed.
 * change strength modifier to use the on hit event, rather than applying the strength effect.  this will allow all mobs to use it, including ranged mobs and creepers
 * reinforcements modifier for more mobs
 * change awareness radius
