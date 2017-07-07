@@ -22,3 +22,4 @@ ___
 * publish official API
 * time of day controller
 * moon phase controller
+* cloud modifiers - mobs spawn lingering clouds of potion effects
