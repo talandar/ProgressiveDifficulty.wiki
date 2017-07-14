@@ -7,6 +7,7 @@ This is a list of features that I would like to add.  Inclusion on this list doe
 * (MC 1.11) Integration with 
 [Hardcore Questing Mod](https://minecraft.curseforge.com/projects/hardcore-questing-mode?gameCategorySlug=mc-mods&projectID=77027).  Uses a reputation as a difficulty counter.  This should let HQM pack makers easily configure the difficulty as the player progresses.
 * (MC 1.11,1.12) Change "Strength Modifier" to "Add Damage Modifier".  Directly edits damage done, instead of adding the strength potion effect.  This makes it work for all non-arrow-shooting mobs.  This means creepers, guardians, and a few others now do extra damage with the modifier that didn't before.
+* (MC 1.11,1.12) add "progdiff killmobs" command that kills ALL mobs.  including farm animals, etc.  
 * ???
 ___
 ## Roadmap
