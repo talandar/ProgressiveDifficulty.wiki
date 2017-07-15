@@ -15,7 +15,6 @@ ___
 * Mob-based difficulty config, allowing more zombie health to be cheaper than more creeper health, for example
 * combine both of those ^^ in a reasonable way, somehow...
 * light-ignoring mob spawns
-* potion effect on-hit modifiers (slow, poison, mining fatigue, hunger, etc)
 * a way of displaying general difficulty of mob and/or which modifiers have been applied
 * reinforcements modifier for more mobs
 * change awareness radius
