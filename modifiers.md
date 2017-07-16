@@ -16,17 +16,11 @@ These modifiers apply a standard Minecraft potion effect to the mob
 Applies resistance to the mob.  Each point of resistance is a 20% damage reduction, and 5 points of resistance causes the mob to be mostly immune to damage.  Valid for all mobs.
 ### Speed Modifier
 The mob increases in walk speed. Valid for all mobs.
-### Strength Modifier
-The mobs melee attacks are improved as with the strength potion effect.  Not valid for ranged mobs.
+### Add Damage Modifier
+The mob attacks do increased damage.  Not applicable for skeletons (or other mobs that register as 'ranged').
 ## Gaze Modifiers
-These modifiers apply a standard Minecraft potion effect to the player when the mob with the modifier is targeting the player, and can see the player.
-### Slowness
-Slow the player's movement.
-### Mining Fatigue
-Slow or prevent the player's mining.
-### Hunger
-Deplete the player's hunger bar.
-### Weakness
-The player does less damage.
+These modifiers apply a standard Minecraft potion effect to the player when the mob with the modifier is targeting the player, and can see the player.  This covers several modifiers:  Slowness, Mining Fatigue, Hunger, and Weakness.
+## On Hit Modifiers
+These modifiers apply a standard Minecraft potion effect to the player when the mob hits the player.  This covers several modifiers:  Slowness, Mining Fatigue, Blindness, Hunger, and Weakness, Poison, and Withering.
 ## Piercing Modifier (Minecraft 1.12 only)
 Damage done by a mob with this modifier ignores armor entirely.
