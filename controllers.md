@@ -24,6 +24,11 @@ Similar to the All Mob Kills Controller, adds difficulty based on the number of 
 The achievement controller adds difficulty depending on which achievements players have received.  By default, all achievement values are zero, and progressive difficulty will attempt to generate a list of all the possible achievements, so that configuration is simple.  Uses the [MultiplePlayerCombinationType](MultiplePlayerCombinationType ) options for players close by.
 
 It is suggested that care is taken to only add difficulty to achievements that merit it.  Taking Inventory, for example, means very little, but killing a wither (and unlocking beacons) could merit a jump in difficulty.
+## Advancement Controller (Minecraft 1.12 only)
+As with the Advancement Controller, uses which advancements the player has achieved to add difficulty. Uses the [MultiplePlayerCombinationType](MultiplePlayerCombinationType ) options for players close by.
+
+## HQM Controller (Minecraft 1.11 only, requires HQM installed)
+The HQM Controller adds difficulty based on a 'reputation' score inside HQM.  This controller is only enabled if HQM is also in the pack.  Quest makers can use HQM to add or remove difficulty per player by adjusting a reputation score to suit them.
 
 ## From Spawner Controller (Minecraft 1.12 only)
 Adds difficulty depending on if a spawn is from a mob spawner.
