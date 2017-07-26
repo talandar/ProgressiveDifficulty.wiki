@@ -10,6 +10,7 @@ ___
 * combine both of those ^^ in a reasonable way, somehow...
 * light-ignoring mob spawns
 * a way of displaying general difficulty of mob and/or which modifiers have been applied
+* a way of showing which region the player is in for area-based config
 * reinforcements modifier for more mobs
 * change awareness radius
 * publish official API
