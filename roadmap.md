@@ -6,7 +6,7 @@ This is a list of features that I would like to add.  Inclusion on this list doe
 * A defined API for other mods to add Controllers or Modifiers that won't break.
 * new command "progdiff region" that tells the player what region they are in
 * Piercing modifier for the 1.11.2 version.
-* BetterQuesting Mod integration - difficulty is a possible reward when both mods are installed.  This lets pack makers add or subtract difficulty as needed when quests are completed.
+* BetterQuesting Mod integration (1.11 only) - difficulty is a possible reward when both mods are installed.  This lets pack makers add or subtract difficulty as needed when quests are completed.
 ___
 ## Roadmap
 * light-ignoring mob spawns
