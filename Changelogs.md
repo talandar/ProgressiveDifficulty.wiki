@@ -1,5 +1,6 @@
 # 2.0.1
-* Fix very spammy log messages about which region an entity was in.  Added entity region info to the configurable debug log.
+* Fix very spammy log messages about which region an entity was in.  
+* Added entity region info to the configurable debug log.
 # 2.0
 * Area, dimension, and Mob based configs.  Allows regions in the world to have different difficulty settings, and allows each mob to have their own settings within that region.  Allows significantly finer control over the difficulty of the world.
 * A defined API for other mods to add Controllers or Modifiers that won't break.
