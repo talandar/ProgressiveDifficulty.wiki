@@ -13,3 +13,4 @@ ___
 * time of day controller
 * moon phase controller
 * cloud modifiers - mobs spawn lingering clouds of potion effects
+* different ways of assigning modifiers to mobs - set order, flat random, tier system
