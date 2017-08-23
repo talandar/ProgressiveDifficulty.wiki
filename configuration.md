@@ -34,6 +34,9 @@ In this case, you'll want to create a new region alongside the default region.  
 
 ***
 
+# Tips
+* When building up a configuration, be sure to use the '/progdiff sync' command to sync the difficulty configuration that is loaded to what is configured.  With this command, you don't have to restart your client to reload any changed configurations.
+
 # Notes
 ## Defaults
 When possible the defaults for controllers are based on what mods are installed.  For example, the MobBaseDifficulty configuration will, if it finds no existing configuration, attempt to discover all mobs that are registered, and set their value to 0.  In this way, you don't have to go and find registry names for mobs to set their difficulty.  Similarly, the HQM and BetterQuesting controllers only appear if the needed mod is installed.
