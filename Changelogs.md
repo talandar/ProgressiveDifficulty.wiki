@@ -1,3 +1,9 @@
+# 3.0
+* new console commands "simulate" and "simulateDetailed" that displays the difficulty of a mob that spawned at your location.  Takes a mob as a parameter for things like the specific mobs killed controller.  The detailed version prints a chart explaining the contribution from each controller as well.
+* better black-listing of non-aggressive mobs.  See the new IMob filter.  This means that by default, non-aggressive mobs will not be modified in any way, including blocking them from spawning. (fix #3)
+* Stop skeletons from rarely spawning without being modified - this would occur when they would have been a spider-riding skeleton.  The spider-riding code ignored the usual spawn mechanics, and so skipped being modified.
+* Note for anyone using the API: removed the CheckSpawn event from SpawnEventDetails, as it didn't have a lot of value that wasn't captured otherwise.  If this hurts an add-on or the like, please let me know.  This is why Progressive Difficulty is now 3.0, as the API changed.
+* **I'm dropping 1.11 support with version 3.0**.
 # 2.0.1
 * Fix very spammy log messages about which region an entity was in.  
 * Added entity region info to the configurable debug log.
