@@ -1,7 +1,6 @@
 # 3.1
-* Fix a couple crashes
-** When a mob doesn't register a mob egg for a mob
-** When the mod is disabled through B:DifficultyControlEnabled=false
+* Fix a couple crashes when a mob doesn't register a mob egg for a mob, or the mod is disabled through B:DifficultyControlEnabled=false
+* Improved logging and resilience to misbehaving controllers.
 
 # 3.0
 * new console commands "simulate" and "simulateDetailed" that displays the difficulty of a mob that spawned at your location.  Takes a mob as a parameter for things like the specific mobs killed controller.  The detailed version prints a chart explaining the contribution from each controller as well.
