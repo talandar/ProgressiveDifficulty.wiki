@@ -1,3 +1,8 @@
+# 3.1
+* Fix a couple crashes
+** When a mob doesn't register a mob egg for a mob
+** When the mod is disabled through B:DifficultyControlEnabled=false
+
 # 3.0
 * new console commands "simulate" and "simulateDetailed" that displays the difficulty of a mob that spawned at your location.  Takes a mob as a parameter for things like the specific mobs killed controller.  The detailed version prints a chart explaining the contribution from each controller as well.
 * better black-listing of non-aggressive mobs.  See the new IMob filter.  This means that by default, non-aggressive mobs will not be modified in any way, including blocking them from spawning. (fix #3)
