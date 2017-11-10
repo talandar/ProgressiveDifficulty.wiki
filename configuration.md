@@ -44,3 +44,6 @@ When possible the defaults for controllers are based on what mods are installed.
 ## Relative Values
 In almost all cases, the difficulty values used in this mod are entirely relative to each other.  The only time this is different is when using negative modifiers to prevent the spawn of mobs with "MobBaseDifficulty".  Negative values here are a chance of not spawning, so are localized from -100 to 0.  Any smaller values will prevent spawning just as well as -100 would if no other modifiers were present.
 
+## Debugging
+You can use the /progdiff simulate[Detailed] [mobname] command to simulate spawns to see how difficult they would be.  Additionally, you can set B:debugSpawnDetails to true to log details for every mob spawned.  Additionally, this prints warnings for any controller that is misbehaving.
+
