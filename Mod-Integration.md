@@ -1,5 +1,4 @@
-Currently, Progressive Difficulty integrates with two mods, both of which become [difficulty controllers](controllers), providing changed difficulty when enabled.
-
+Currently, Progressive Difficulty integrates with two mods, both of which become [difficulty controllers](controllers), providing changed difficulty when enabled.  These are only available in the 1.11 version for now.
 # Hardcore Questing Mod
 The HQM mod integration uses the HQM concept of 'Reputation' to define difficulty.  Quests can add and remove reputation to adjust difficulty.
 
